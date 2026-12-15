@@ -1,0 +1,11 @@
+/config.toml
+__pycache__/
+*.py[cod]
+.venv/
+data/
+logs/
+*.log
+.pytest_cache/
+config_back/
+config_back_*/
+config.toml.backup*

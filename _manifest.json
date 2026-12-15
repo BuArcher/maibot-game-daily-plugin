@@ -1,0 +1,62 @@
+{
+  "manifest_version": 2,
+  "id": "com.maibot.game-daily",
+  "version": "1.0.4",
+  "name": "游戏资讯日报",
+  "description": "每日采集公开 RSS/Atom 与 Steam 官方游戏新闻，去重、AI 中文摘要分类，使用 Pillow 生成本地竖版海报并定时推送；支持手动命令与 LLM 工具。",
+  "author": {
+    "name": "BuArcher",
+    "url": "https://github.com/BuArcher"
+  },
+  "license": "GPL-3.0-or-later",
+  "urls": {
+    "repository": "https://github.com/BuArcher/maibot-game-daily-plugin",
+    "homepage": "https://github.com/BuArcher/maibot-game-daily-plugin",
+    "issues": "https://github.com/BuArcher/maibot-game-daily-plugin/issues"
+  },
+  "host_application": {
+    "min_version": "1.4.0",
+    "max_version": "1.4.99"
+  },
+  "sdk": {
+    "min_version": "2.24.0",
+    "max_version": "2.99.99"
+  },
+  "dependencies": [
+    {
+      "type": "python_package",
+      "name": "aiohttp",
+      "version_spec": ">=3.8.0"
+    },
+    {
+      "type": "python_package",
+      "name": "pillow",
+      "version_spec": ">=9"
+    },
+    {
+      "type": "python_package",
+      "name": "tzdata",
+      "version_spec": ">=2024.1"
+    }
+  ],
+  "capabilities": [
+    "send.text",
+    "send.image",
+    "llm.generate",
+    "llm.get_available_models",
+    "chat.get_stream_by_group_id",
+    "chat.get_stream_by_user_id",
+    "chat.open_session"
+  ],
+  "i18n": {
+    "default_locale": "zh-CN"
+  },
+  "display": {
+    "icon": {
+      "type": "local",
+      "value": "assets/icon.svg",
+      "fallback": "newspaper",
+      "background": "#1C272C"
+    }
+  }
+}
