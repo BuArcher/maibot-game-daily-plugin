@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "id": "com.maibot.game-daily",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "name": "游戏资讯日报",
   "description": "每日采集公开 RSS/Atom 与 Steam 官方游戏新闻，去重、AI 中文摘要分类，使用 Pillow 生成本地竖版海报并定时推送；支持手动命令与 LLM 工具。",
   "author": {
@@ -16,7 +16,7 @@
   },
   "host_application": {
     "min_version": "1.4.0",
-    "max_version": "1.4.99"
+    "max_version": "1.5.99"
   },
   "sdk": {
     "min_version": "2.24.0",
